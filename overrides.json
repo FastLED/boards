@@ -6,7 +6,8 @@
   "10c4": "Silicon Labs",
   "0403": "FTDI",
   "1a86": "QinHeng Electronics",
-  "067b": "Prolific Technology"
+  "067b": "Prolific Technology",
+  "2886": "Seeed Studio"
  },
  "vidpid_overrides": {},
  "usb_profiles": [
@@ -411,6 +412,82 @@
     "source_url": "https://github.com/ch32-rs/wchisp/blob/f0f13c471bf04e050b987c19bc80bc394a3dca47/src/transport/usb.rs",
     "source_revision": "f0f13c471bf04e050b987c19bc80bc394a3dca47",
     "source_class": "hardware-evidence"
+   }
+  },
+  {
+   "board_id": "xiaoblesense_adafruit",
+   "aliases": ["xiaoblesense", "Seeed XIAO BLE Sense", "Seeed XIAO nRF52840 Sense"],
+   "vidpid": "2886:8045",
+   "purpose": "runtime",
+   "role": "runtime_cdc",
+   "transport": "usb",
+   "interface": "cdc",
+   "reset": "touch-1200",
+   "handoff": "bootloader",
+   "platform": "nordicnrf52",
+   "family": "nrf52840",
+   "priority": 1000,
+   "provenance": {
+    "source_url": "https://github.com/Seeed-Studio/Adafruit_nRF52_Arduino/blob/667f05fdaafd01a05d8027d7dbbf1f4e0b137047/boards.txt",
+    "source_revision": "667f05fdaafd01a05d8027d7dbbf1f4e0b137047",
+    "source_class": "arduino-core"
+   }
+  },
+  {
+   "board_id": "xiaoblesense_adafruit",
+   "aliases": ["xiaoblesense", "Seeed XIAO BLE Sense", "Seeed XIAO nRF52840 Sense"],
+   "vidpid": "2886:0045",
+   "purpose": "bootloader",
+   "role": "bootloader_uf2",
+   "transport": "uf2",
+   "interface": "msc",
+   "reset": "manual",
+   "handoff": "bootloader",
+   "platform": "nordicnrf52",
+   "family": "nrf52840",
+   "priority": 1000,
+   "provenance": {
+    "source_url": "https://github.com/Seeed-Studio/Adafruit_nRF52_Arduino/blob/667f05fdaafd01a05d8027d7dbbf1f4e0b137047/boards.txt",
+    "source_revision": "667f05fdaafd01a05d8027d7dbbf1f4e0b137047",
+    "source_class": "arduino-core"
+   }
+  },
+  {
+   "board_id": "xiaoble_adafruit",
+   "aliases": ["xiaoble", "Seeed XIAO BLE", "Seeed XIAO nRF52840"],
+   "vidpid": "2886:8044",
+   "purpose": "runtime",
+   "role": "runtime_cdc",
+   "transport": "usb",
+   "interface": "cdc",
+   "reset": "touch-1200",
+   "handoff": "bootloader",
+   "platform": "nordicnrf52",
+   "family": "nrf52840",
+   "priority": 1000,
+   "provenance": {
+    "source_url": "https://github.com/Seeed-Studio/Adafruit_nRF52_Arduino/blob/667f05fdaafd01a05d8027d7dbbf1f4e0b137047/boards.txt",
+    "source_revision": "667f05fdaafd01a05d8027d7dbbf1f4e0b137047",
+    "source_class": "arduino-core"
+   }
+  },
+  {
+   "board_id": "xiaoble_adafruit",
+   "aliases": ["xiaoble", "Seeed XIAO BLE", "Seeed XIAO nRF52840"],
+   "vidpid": "2886:0044",
+   "purpose": "bootloader",
+   "role": "bootloader_uf2",
+   "transport": "uf2",
+   "interface": "msc",
+   "reset": "manual",
+   "handoff": "bootloader",
+   "platform": "nordicnrf52",
+   "family": "nrf52840",
+   "priority": 1000,
+   "provenance": {
+    "source_url": "https://github.com/Seeed-Studio/Adafruit_nRF52_Arduino/blob/667f05fdaafd01a05d8027d7dbbf1f4e0b137047/boards.txt",
+    "source_revision": "667f05fdaafd01a05d8027d7dbbf1f4e0b137047",
+    "source_class": "arduino-core"
    }
   }
  ],
