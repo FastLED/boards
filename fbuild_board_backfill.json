@@ -9,7 +9,8 @@
       "nrfmicro (1209:5284): adafruit/Adafruit_nRF52_Bootloader/src/boards/nrfmicro/board.h — USB_DESC_VID 0x1209 / USB_DESC_UF2_PID 0x5284 / USB_DESC_CDC_ONLY_PID 0x5284. pid.codes openmoko allocation, confirmed at https://pid.codes/1209/5284/.",
       "esp32-s2-saola-1 (10c4:ea60): docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s2/esp32-s2-saola-1/user_guide_v1.2.html — 'Single USB-UART bridge chip provides transfer rates up to 3 Mbps.' Chip is a CP2102 with the default Silicon Labs descriptor.",
       "sparkfun_thingplusmatter (1366:0101): learn.sparkfun.com/tutorials/sparkfun-thing-plus-matter---mgm240p-hookup-guide/all — 'An EFM32GG12B410F1024GL120-A microcontroller is used as J-Link programmer and debugging IC on the board.' VID 1366 is Segger; 0101 is the standard J-Link PID (uncertain vs 0105 J-Link OB CDC without a physical dump). Silicon Labs Arduino boards.txt omits VID/PID for this board.",
-      "ch32v003f4p6_evt_r0 (1a86:8010): docs.zephyrproject.org/latest/boards/wch/ch32v003f4p6_dev_board — the EVT board has no onboard USB and is shipped with a WCH-LinkE debugger. RISC-V mode 8010 is required (ARM mode 8012 cannot flash RISC-V chips)."
+      "ch32v003f4p6_evt_r0 (1a86:8010): docs.zephyrproject.org/latest/boards/wch/ch32v003f4p6_dev_board — the EVT board has no onboard USB and is shipped with a WCH-LinkE debugger. RISC-V mode 8010 is required (ARM mode 8012 cannot flash RISC-V chips).",
+      "xiaoblesense_adafruit (2886:8045 runtime, 2886:0045 bootloader) and xiaoble_adafruit (2886:8044 runtime, 2886:0044 bootloader): Seeed-Studio/Adafruit_nRF52_Arduino/boards.txt at 667f05fdaafd01a05d8027d7dbbf1f4e0b137047 (Seeed_nRF52_Boards 1.1.13)."
     ],
     "_skip": "ignored by extract_other.py (only records with vid+pid+vendor/product fields are ingested)"
   },
@@ -54,5 +55,17 @@
    "_source": "learn.sparkfun.com/tutorials/sparkfun-thing-plus-matter---mgm240p-hookup-guide/all"},
 
   {"vid": "1a86", "pid": "8010", "product": "WCH-LinkE (RISC-V mode; bundled with CH32V003F4P6-EVT-R0)",
-   "_source": "docs.zephyrproject.org/latest/boards/wch/ch32v003f4p6_dev_board"}
+   "_source": "docs.zephyrproject.org/latest/boards/wch/ch32v003f4p6_dev_board"},
+
+  {"vid": "2886", "pid": "8045", "product": "Seeed Studio XIAO nRF52840 Sense (runtime USB CDC)",
+   "_source": "Seeed-Studio/Adafruit_nRF52_Arduino/boards.txt at 667f05fdaafd01a05d8027d7dbbf1f4e0b137047"},
+
+  {"vid": "2886", "pid": "0045", "product": "Seeed Studio XIAO nRF52840 Sense (UF2/DFU bootloader)",
+   "_source": "Seeed-Studio/Adafruit_nRF52_Arduino/boards.txt at 667f05fdaafd01a05d8027d7dbbf1f4e0b137047"},
+
+  {"vid": "2886", "pid": "8044", "product": "Seeed Studio XIAO nRF52840 (runtime USB CDC)",
+   "_source": "Seeed-Studio/Adafruit_nRF52_Arduino/boards.txt at 667f05fdaafd01a05d8027d7dbbf1f4e0b137047"},
+
+  {"vid": "2886", "pid": "0044", "product": "Seeed Studio XIAO nRF52840 (UF2/DFU bootloader)",
+   "_source": "Seeed-Studio/Adafruit_nRF52_Arduino/boards.txt at 667f05fdaafd01a05d8027d7dbbf1f4e0b137047"}
 ]
