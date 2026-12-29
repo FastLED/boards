@@ -71,3 +71,29 @@ def test_validation_rejects_tampered_transport_and_match():
     entry["transport"] = "bogus"
     with pytest.raises(ValueError):
         validate_profiles(artifact)
+
+
+def test_curated_compile_identity_sets_primary_compile_identity():
+    artifact = build_profiles(
+        [],
+        {
+            "usb_profiles": [
+                {
+                    "board_id": "xiaoblesense_adafruit",
+                    "vidpid": "2886:8045",
+                    "purpose": "compile",
+                    "role": "runtime_cdc",
+                    "transport": "usb",
+                    "reset": "touch-1200",
+                    "handoff": "bootloader",
+                    "provenance": {
+                        "source_url": "boards.txt",
+                        "source_revision": "a" * 40,
+                        "source_class": "arduino-core",
+                    },
+                }
+            ]
+        },
+    )
+    assert artifact["boards"]["xiaoblesense_adafruit"]["primary_compile_identity"] == "2886:8045"
+    validate_profiles(artifact)
