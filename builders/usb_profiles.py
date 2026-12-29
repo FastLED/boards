@@ -161,6 +161,14 @@ def build_profiles(boards: list[dict[str, Any]], other: Any = None) -> dict[str,
             vp = key
             if board_id:
                 add(board_id, vp, purpose, rec, source)
+                if (
+                    purpose == "compile"
+                    and match.get("pid") is not None
+                    and match.get("pid_mask") is None
+                ):
+                    current = primary_compile_identities.get(board_id)
+                    if current is None or (3, vp) > current:
+                        primary_compile_identities[board_id] = (3, vp)
             else:
                 # Generic bridge/probe identities remain addressable even
                 # without a board profile.
